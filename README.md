@@ -1,6 +1,30 @@
 # Getting Started with Create React App
 
+## Video upload demo
+
+- Dev server: `npm start`
+- Tests: `npm test`
+- E2E: `npm run e2e` (start dev server separately)
+
+MSW mocks start automatically in development.
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+
+## Supabase configuration
+
+Optional: enable direct uploads to Supabase Storage.
+
+1. Create a Supabase project and enable Storage.
+2. Create a public bucket named `videos` (or use your own name).
+3. Copy `.env.example` to `.env` and set the values:
+
+```
+REACT_APP_SUPABASE_URL=your-project-url
+REACT_APP_SUPABASE_ANON_KEY=your-anon-key
+REACT_APP_SUPABASE_BUCKET=videos
+```
+
+When these variables exist, uploads go to Supabase. Otherwise the app uses the existing `/api/videos/upload/*` endpoints.
 
 ## Available Scripts
 
